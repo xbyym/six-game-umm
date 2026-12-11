@@ -1,0 +1,126 @@
+{
+  "train": {
+    "ferry": [
+      "ferry-train-000-full-r0-f00",
+      "ferry-train-001-full-r0-f08",
+      "ferry-train-002-full-r0-f08",
+      "ferry-train-003-full-r0-f00",
+      "ferry-train-004-full-r0-f08",
+      "ferry-train-005-full-r0-f08",
+      "ferry-train-006-full-r0-f08",
+      "ferry-train-007-full-r0-f16"
+    ],
+    "freight": [
+      "freight-train-000-full-r0-f00",
+      "freight-train-001-full-r0-f16",
+      "freight-train-002-full-r0-f08",
+      "freight-train-003-full-r0-f08",
+      "freight-train-004-full-r0-f08",
+      "freight-train-006-full-r0-f16",
+      "freight-train-007-full-r0-f08",
+      "freight-train-008-full-r0-f08"
+    ],
+    "garden": [
+      "garden-train-000-full-r0-f00",
+      "garden-train-001-full-r0-f16",
+      "garden-train-002-full-r0-f16",
+      "garden-train-003-full-r0-f16",
+      "garden-train-004-full-r0-f08",
+      "garden-train-005-full-r0-f16",
+      "garden-train-006-full-r0-f08",
+      "garden-train-007-full-r0-f08"
+    ],
+    "marsh": [
+      "marsh-train-000-route1-r0-f16",
+      "marsh-train-001-route1-r0-f08",
+      "marsh-train-002-route1-r0-f08",
+      "marsh-train-003-route1-r0-f16",
+      "marsh-train-004-route1-r0-f08",
+      "marsh-train-006-route1-r0-f00",
+      "marsh-train-007-route1-r0-f08",
+      "marsh-train-008-route1-r0-f08"
+    ],
+    "cloister": [
+      "cloister-train-000-full-r0-f08",
+      "cloister-train-001-full-r0-f08",
+      "cloister-train-002-full-r0-f08",
+      "cloister-train-003-full-r0-f08",
+      "cloister-train-004-full-r0-f08",
+      "cloister-train-005-full-r0-f08",
+      "cloister-train-006-full-r0-f08",
+      "cloister-train-007-full-r0-f08"
+    ],
+    "ruins": [
+      "ruins-train-000-route1-r0-f08",
+      "ruins-train-001-route1-r0-f08",
+      "ruins-train-002-route1-r0-f00",
+      "ruins-train-003-route1-r0-f08",
+      "ruins-train-004-route1-r0-f08",
+      "ruins-train-005-route1-r0-f08",
+      "ruins-train-006-route1-r0-f08",
+      "ruins-train-007-route1-r0-f00"
+    ]
+  },
+  "test": {
+    "ferry": [
+      "ferry-test-000-full-r0-f08",
+      "ferry-test-001-full-r0-f16",
+      "ferry-test-002-full-r0-f08",
+      "ferry-test-003-full-r0-f08",
+      "ferry-test-004-full-r0-f08",
+      "ferry-test-005-full-r0-f08",
+      "ferry-test-006-full-r0-f08",
+      "ferry-test-007-full-r0-f08"
+    ],
+    "freight": [
+      "freight-test-000-full-r0-f08",
+      "freight-test-001-full-r0-f08",
+      "freight-test-002-full-r0-f16",
+      "freight-test-003-full-r0-f16",
+      "freight-test-004-full-r0-f08",
+      "freight-test-005-full-r0-f16",
+      "freight-test-006-full-r0-f08",
+      "freight-test-007-full-r0-f00"
+    ],
+    "garden": [
+      "garden-test-000-full-r0-f08",
+      "garden-test-001-full-r0-f00",
+      "garden-test-002-full-r0-f08",
+      "garden-test-003-full-r0-f00",
+      "garden-test-004-full-r0-f16",
+      "garden-test-005-full-r0-f08",
+      "garden-test-006-full-r0-f08",
+      "garden-test-007-full-r0-f08"
+    ],
+    "marsh": [
+      "marsh-test-000-route1-r0-f00",
+      "marsh-test-001-route1-r0-f08",
+      "marsh-test-002-route1-r0-f16",
+      "marsh-test-003-route1-r0-f16",
+      "marsh-test-004-route1-r0-f16",
+      "marsh-test-005-route1-r0-f00",
+      "marsh-test-006-route1-r0-f08",
+      "marsh-test-007-route1-r0-f00"
+    ],
+    "cloister": [
+      "cloister-test-000-full-r0-f08",
+      "cloister-test-001-full-r0-f16",
+      "cloister-test-002-full-r0-f08",
+      "cloister-test-003-full-r0-f08",
+      "cloister-test-004-full-r0-f08",
+      "cloister-test-005-full-r0-f08",
+      "cloister-test-006-full-r0-f08",
+      "cloister-test-007-full-r0-f16"
+    ],
+    "ruins": [
+      "ruins-test-000-route1-r0-f08",
+      "ruins-test-001-route1-r0-f08",
+      "ruins-test-002-route1-r0-f16",
+      "ruins-test-003-route1-r0-f08",
+      "ruins-test-004-route1-r0-f08",
+      "ruins-test-005-route1-r0-f08",
+      "ruins-test-006-route1-r0-f08",
+      "ruins-test-007-route1-r0-f08"
+    ]
+  }
+}

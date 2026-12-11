@@ -1,0 +1,69 @@
+{
+  "parent": "standalone/joint-paired/checkpoints/step-010000",
+  "world_size": 6,
+  "batch_per_gpu": 64,
+  "global_batch": 384,
+  "batch_history": [
+    {
+      "from_step": 10001,
+      "per_gpu": 16
+    },
+    {
+      "from_step": 10501,
+      "per_gpu": 64
+    }
+  ],
+  "total_loss": "change-weighted flow + 0.15 * semantic",
+  "fit_replay_probability": 0.2,
+  "remaining_four_from": 12001,
+  "guard_replay_from": 11001,
+  "guard_replay_ids": [
+    "cloister-train-040-full-r0-f16",
+    "cloister-train-040-full-r1-f16",
+    "cloister-train-010-full-r0-f08",
+    "cloister-train-010-full-r1-f08",
+    "cloister-extra-040-cNone-r0-f16",
+    "cloister-extra-040-cNone-r1-f16"
+  ],
+  "fit_ids": [
+    "cloister-train-040-full-r0-f08",
+    "cloister-train-040-full-r1-f08",
+    "cloister-train-010-full-r0-f00",
+    "cloister-train-010-full-r1-f00",
+    "cloister-extra-040-cNone-r0-f08",
+    "cloister-extra-040-cNone-r1-f08",
+    "ferry-train-038-short-r0-f08",
+    "ferry-train-038-short-r1-f08",
+    "ferry-train-009-opposite_berth-r0-f08",
+    "ferry-train-009-opposite_berth-r1-f08",
+    "ferry-train-027-short-r0-f16",
+    "ferry-train-027-short-r1-f16",
+    "freight-train-040-full-r0-f08",
+    "freight-train-040-full-r1-f08",
+    "freight-train-039-full-r0-f08",
+    "freight-train-039-full-r1-f08",
+    "freight-train-005-full-r0-f08",
+    "freight-train-005-full-r1-f08",
+    "garden-train-037-full-r0-f16",
+    "garden-train-037-full-r1-f16",
+    "garden-train-027-short-r0-f16",
+    "garden-train-027-short-r1-f16",
+    "garden-train-024-short-r0-f16",
+    "garden-train-024-short-r1-f16",
+    "marsh-train-040-route1-r0-f16",
+    "marsh-train-040-route1-r1-f16",
+    "marsh-train-039-route1-r0-f08",
+    "marsh-train-039-route1-r1-f08",
+    "marsh-train-005-route1-r0-f08",
+    "marsh-train-005-route1-r1-f08",
+    "ruins-extra-019-c1-r0-f08",
+    "ruins-extra-019-c1-r1-f08",
+    "ruins-extra-039-c0-r0-f04",
+    "ruins-extra-039-c0-r1-f04",
+    "ruins-train-008-route1-r0-f08",
+    "ruins-train-008-route1-r1-f08"
+  ],
+  "train_blocks": 22560,
+  "steps": 14000,
+  "interval": 500
+}

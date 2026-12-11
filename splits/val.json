@@ -1,0 +1,126 @@
+{
+  "train": {
+    "ferry": [
+      "ferry-train-000-full-r0-f00",
+      "ferry-train-001-full-r0-f08",
+      "ferry-train-002-full-r0-f08",
+      "ferry-train-003-full-r0-f00",
+      "ferry-train-004-full-r0-f08",
+      "ferry-train-005-full-r0-f08",
+      "ferry-train-006-full-r0-f08",
+      "ferry-train-007-full-r0-f16"
+    ],
+    "freight": [
+      "freight-train-000-full-r0-f00",
+      "freight-train-001-full-r0-f16",
+      "freight-train-002-full-r0-f08",
+      "freight-train-003-full-r0-f08",
+      "freight-train-004-full-r0-f08",
+      "freight-train-006-full-r0-f16",
+      "freight-train-007-full-r0-f08",
+      "freight-train-008-full-r0-f08"
+    ],
+    "garden": [
+      "garden-train-000-full-r0-f00",
+      "garden-train-001-full-r0-f16",
+      "garden-train-002-full-r0-f16",
+      "garden-train-003-full-r0-f16",
+      "garden-train-004-full-r0-f08",
+      "garden-train-005-full-r0-f16",
+      "garden-train-006-full-r0-f08",
+      "garden-train-007-full-r0-f08"
+    ],
+    "marsh": [
+      "marsh-train-000-route1-r0-f16",
+      "marsh-train-001-route1-r0-f08",
+      "marsh-train-002-route1-r0-f08",
+      "marsh-train-003-route1-r0-f16",
+      "marsh-train-004-route1-r0-f08",
+      "marsh-train-006-route1-r0-f00",
+      "marsh-train-007-route1-r0-f08",
+      "marsh-train-008-route1-r0-f08"
+    ],
+    "cloister": [
+      "cloister-train-000-full-r0-f08",
+      "cloister-train-001-full-r0-f08",
+      "cloister-train-002-full-r0-f08",
+      "cloister-train-003-full-r0-f08",
+      "cloister-train-004-full-r0-f08",
+      "cloister-train-005-full-r0-f08",
+      "cloister-train-006-full-r0-f08",
+      "cloister-train-007-full-r0-f08"
+    ],
+    "ruins": [
+      "ruins-train-000-route1-r0-f08",
+      "ruins-train-001-route1-r0-f08",
+      "ruins-train-002-route1-r0-f00",
+      "ruins-train-003-route1-r0-f08",
+      "ruins-train-004-route1-r0-f08",
+      "ruins-train-005-route1-r0-f08",
+      "ruins-train-006-route1-r0-f08",
+      "ruins-train-007-route1-r0-f00"
+    ]
+  },
+  "val": {
+    "ferry": [
+      "ferry-val-000-full-r0-f16",
+      "ferry-val-001-full-r0-f00",
+      "ferry-val-002-full-r0-f16",
+      "ferry-val-003-full-r0-f08",
+      "ferry-val-004-full-r0-f08",
+      "ferry-val-005-full-r0-f08",
+      "ferry-val-006-full-r0-f08",
+      "ferry-val-007-full-r0-f08"
+    ],
+    "freight": [
+      "freight-val-000-full-r0-f08",
+      "freight-val-001-full-r0-f16",
+      "freight-val-002-full-r0-f00",
+      "freight-val-003-full-r0-f08",
+      "freight-val-004-full-r0-f08",
+      "freight-val-005-full-r0-f08",
+      "freight-val-006-full-r0-f08",
+      "freight-val-007-full-r0-f08"
+    ],
+    "garden": [
+      "garden-val-000-full-r0-f08",
+      "garden-val-001-full-r0-f00",
+      "garden-val-002-full-r0-f00",
+      "garden-val-003-full-r0-f08",
+      "garden-val-004-full-r0-f08",
+      "garden-val-005-full-r0-f08",
+      "garden-val-006-full-r0-f08",
+      "garden-val-007-full-r0-f00"
+    ],
+    "marsh": [
+      "marsh-val-000-route1-r0-f16",
+      "marsh-val-001-route1-r0-f08",
+      "marsh-val-002-route1-r0-f08",
+      "marsh-val-003-route1-r0-f08",
+      "marsh-val-004-route1-r0-f16",
+      "marsh-val-005-route1-r0-f08",
+      "marsh-val-006-route1-r0-f16",
+      "marsh-val-007-route1-r0-f08"
+    ],
+    "cloister": [
+      "cloister-val-000-full-r0-f00",
+      "cloister-val-001-full-r0-f08",
+      "cloister-val-002-full-r0-f08",
+      "cloister-val-003-full-r0-f08",
+      "cloister-val-004-full-r0-f16",
+      "cloister-val-005-full-r0-f16",
+      "cloister-val-006-full-r0-f08",
+      "cloister-val-007-full-r0-f00"
+    ],
+    "ruins": [
+      "ruins-val-000-route1-r0-f08",
+      "ruins-val-001-route1-r0-f08",
+      "ruins-val-002-route1-r0-f00",
+      "ruins-val-003-route1-r0-f08",
+      "ruins-val-004-route1-r0-f08",
+      "ruins-val-005-route1-r0-f08",
+      "ruins-val-006-route1-r0-f08",
+      "ruins-val-007-route1-r0-f08"
+    ]
+  }
+}

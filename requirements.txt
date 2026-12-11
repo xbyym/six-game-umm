@@ -1,0 +1,14 @@
+# Install the CUDA build of torch 2.6.0 and torchvision 0.21.0 first.
+# Build/install flash-attn 2.7.4.post1 after torch (see README).
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.49.0
+safetensors==0.5.3
+tokenizers==0.21.4
+einops==0.8.1
+numpy==1.26.4
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86
+scipy==1.12.0
+accelerate==1.13.0
+sentencepiece==0.1.99

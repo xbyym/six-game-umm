@@ -1,0 +1,5 @@
+domain,tag,model,A,B,C
+three,implicit,原生 E,853,733,552
+three,pred,显式预测,761,782,448
+real,implicit,原生 E,844,749,563
+real,pred,显式预测,692,717,407

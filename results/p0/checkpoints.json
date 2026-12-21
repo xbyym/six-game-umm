@@ -1,0 +1,228 @@
+{
+  "real-implicit": {
+    "model": {
+      "path": "real/extra/3e/step-005000.pt",
+      "bytes": 5574149638,
+      "mtime_ns": 1797771285132366910,
+      "sha256": "a83e8931dfce356961b429b8c4e4df0703c7f8ae8a55799b440c4159b3a0a6da"
+    },
+    "parent": {
+      "path": "three/extra/3e/step-005000.pt",
+      "bytes": 5574149638,
+      "mtime_ns": 1797737189038698003,
+      "sha256": "5f690f2e088e5b0c389e74314bdd2b5513529003ae2188404002d96ddbf2f7ee"
+    },
+    "finished": {
+      "step": 5000,
+      "updates": 5000,
+      "source": "umm",
+      "branch": "us",
+      "finished": "2026-12-20 13:05:45"
+    },
+    "config": {
+      "parameters": 2787020288,
+      "seed": 15011,
+      "kv_layers": 36,
+      "accum": 1,
+      "global_batch": 192,
+      "world": 6,
+      "steps": 5000,
+      "full": 20000,
+      "blocks": 40000,
+      "global_clips": 96,
+      "frames": 17,
+      "fps": 4,
+      "actions": 4,
+      "resolution": 640,
+      "patch": 4,
+      "teacher_forcing": true,
+      "native_kv": true,
+      "optimizer": "fresh AdamW",
+      "training_start": 0,
+      "lr": [
+        3.6e-05,
+        0.00010499999999999999
+      ],
+      "weight_decay": 0.01,
+      "warmup": 100,
+      "micro": 32,
+      "generator_state_loss": false,
+      "parent_step": 5000,
+      "understanding_step": 500,
+      "index_sha256": "2411348383bac3f025037e609c4ed729d763d4b3b1e5e01579e888c6722eb64d",
+      "source_name": "umm",
+      "view": "e"
+    }
+  },
+  "real-pred": {
+    "model": {
+      "path": "p0/real/runs/p0-pred/step-005000.pt",
+      "bytes": 5575111828,
+      "mtime_ns": 1797836847099139266,
+      "sha256": "1cab3cc838aad30fd72ed5e4d13889c8f9d00ec46130bebba8e5091a1d9aabe0"
+    },
+    "parent": {
+      "path": "three/extra/3e/step-005000.pt",
+      "bytes": 5574149638,
+      "mtime_ns": 1797737189038698003,
+      "sha256": "5f690f2e088e5b0c389e74314bdd2b5513529003ae2188404002d96ddbf2f7ee"
+    },
+    "finished": {
+      "step": 5000,
+      "updates": 5000,
+      "source": "umm",
+      "branch": "us",
+      "finished": "2026-12-21 07:19:56"
+    },
+    "config": {
+      "parameters": 2787499520,
+      "seed": 15011,
+      "kv_layers": 36,
+      "accum": 1,
+      "global_batch": 192,
+      "world": 6,
+      "steps": 5000,
+      "full": 20000,
+      "blocks": 40000,
+      "global_clips": 96,
+      "frames": 17,
+      "fps": 4,
+      "actions": 4,
+      "resolution": 640,
+      "patch": 4,
+      "teacher_forcing": true,
+      "native_kv": false,
+      "optimizer": "fresh AdamW",
+      "training_start": 0,
+      "lr": [
+        3.6e-05,
+        0.00010499999999999999
+      ],
+      "weight_decay": 0.01,
+      "warmup": 100,
+      "micro": 32,
+      "generator_state_loss": false,
+      "parent_step": 5000,
+      "understanding_step": 500,
+      "index_sha256": "2411348383bac3f025037e609c4ed729d763d4b3b1e5e01579e888c6722eb64d",
+      "p0_training": "pred",
+      "source_name": "UMM top-1 IDs",
+      "view": "explicit",
+      "label_sha256": "e03d96b2f52e1e32ccb7be5c6debb8e36be018af7acf9bd607b601b63eb004ba",
+      "init_sha256": "5f690f2e088e5b0c389e74314bdd2b5513529003ae2188404002d96ddbf2f7ee"
+    }
+  },
+  "three-implicit": {
+    "model": {
+      "path": "three/extra/3e/step-005000.pt",
+      "bytes": 5574149638,
+      "mtime_ns": 1797737189038698003,
+      "sha256": "5f690f2e088e5b0c389e74314bdd2b5513529003ae2188404002d96ddbf2f7ee"
+    },
+    "parent": {
+      "path": "S1/step-010000.pt",
+      "bytes": 5574149574,
+      "mtime_ns": 1797688033319504455,
+      "sha256": "a8241567a1dd4d3cda4ad888ba9cb51da14882162ef915f7ef48c2c6761b866e"
+    },
+    "finished": {
+      "step": 5000,
+      "updates": 5000,
+      "source": "umm",
+      "branch": "us",
+      "finished": "2026-12-20 03:37:20"
+    },
+    "config": {
+      "parameters": 2787020288,
+      "seed": 15011,
+      "kv_layers": 36,
+      "accum": 1,
+      "global_batch": 192,
+      "world": 6,
+      "steps": 5000,
+      "full": 20000,
+      "blocks": 40000,
+      "global_clips": 96,
+      "frames": 17,
+      "fps": 4,
+      "actions": 4,
+      "resolution": 640,
+      "patch": 4,
+      "teacher_forcing": true,
+      "native_kv": true,
+      "optimizer": "fresh AdamW",
+      "training_start": 0,
+      "lr": [
+        3.6e-05,
+        0.00010499999999999999
+      ],
+      "weight_decay": 0.01,
+      "warmup": 100,
+      "micro": 32,
+      "generator_state_loss": false,
+      "parent_step": 10000,
+      "understanding_step": 500,
+      "index_sha256": "2411348383bac3f025037e609c4ed729d763d4b3b1e5e01579e888c6722eb64d",
+      "source_name": "umm",
+      "view": "e"
+    }
+  },
+  "three-pred": {
+    "model": {
+      "path": "p0/three/runs/p0-pred/step-005000.pt",
+      "bytes": 5575111828,
+      "mtime_ns": 1797828577885714282,
+      "sha256": "cdc231d39ce7f362f9f76b17b78f8548656ae8457884313e9c699a49f3917c26"
+    },
+    "parent": {
+      "path": "S1/step-010000.pt",
+      "bytes": 5574149574,
+      "mtime_ns": 1797688033319504455,
+      "sha256": "a8241567a1dd4d3cda4ad888ba9cb51da14882162ef915f7ef48c2c6761b866e"
+    },
+    "finished": {
+      "step": 5000,
+      "updates": 5000,
+      "source": "umm",
+      "branch": "us",
+      "finished": "2026-12-21 05:01:52"
+    },
+    "config": {
+      "parameters": 2787499520,
+      "seed": 15011,
+      "kv_layers": 36,
+      "accum": 1,
+      "global_batch": 192,
+      "world": 6,
+      "steps": 5000,
+      "full": 20000,
+      "blocks": 40000,
+      "global_clips": 96,
+      "frames": 17,
+      "fps": 4,
+      "actions": 4,
+      "resolution": 640,
+      "patch": 4,
+      "teacher_forcing": true,
+      "native_kv": false,
+      "optimizer": "fresh AdamW",
+      "training_start": 0,
+      "lr": [
+        3.6e-05,
+        0.00010499999999999999
+      ],
+      "weight_decay": 0.01,
+      "warmup": 100,
+      "micro": 32,
+      "generator_state_loss": false,
+      "parent_step": 10000,
+      "understanding_step": 500,
+      "index_sha256": "2411348383bac3f025037e609c4ed729d763d4b3b1e5e01579e888c6722eb64d",
+      "p0_training": "pred",
+      "source_name": "UMM top-1 IDs",
+      "view": "explicit",
+      "label_sha256": "3a53de03fd989a65399d1e32c333f71378d8944e0648bf02a07a46b9ef60f3b9",
+      "init_sha256": "a8241567a1dd4d3cda4ad888ba9cb51da14882162ef915f7ef48c2c6761b866e"
+    }
+  }
+}

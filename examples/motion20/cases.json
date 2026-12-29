@@ -1,0 +1,246 @@
+{
+  "base": {
+    "manifest": "D2",
+    "row": {
+      "venue": "W",
+      "l": {
+        "gate": 2,
+        "lever": 9,
+        "leverB": 16,
+        "pad": 3,
+        "padB": 5,
+        "walls": [
+          7,
+          30
+        ]
+      },
+      "s": [
+        8,
+        0,
+        15,
+        11,
+        0
+      ],
+      "gid": "train-W-08-09",
+      "uid": "train-W-08-09-11",
+      "acts": [
+        1,
+        1
+      ],
+      "states": [
+        [
+          8,
+          0,
+          15,
+          11,
+          0
+        ],
+        [
+          15,
+          0,
+          22,
+          11,
+          0
+        ],
+        [
+          22,
+          0,
+          29,
+          11,
+          0
+        ]
+      ],
+      "kinds": [
+        "push",
+        "push"
+      ]
+    },
+    "rgb_sha256": "5a617a7ebdb6727aab114824e8992dd089cb9fc5104c43f5db0167ae102e6d44",
+    "ids_sha256": "8931d0f13b111df9b9f1b6c3acaa8828698072e64d595b47a8e2d2f696813a36"
+  },
+  "turn": {
+    "manifest": "D2",
+    "row": {
+      "venue": "W",
+      "l": {
+        "gate": 2,
+        "lever": 9,
+        "leverB": 16,
+        "pad": 3,
+        "padB": 5,
+        "walls": [
+          7,
+          30
+        ]
+      },
+      "s": [
+        8,
+        0,
+        15,
+        11,
+        0
+      ],
+      "gid": "train-W-08-09",
+      "uid": "train-W-08-09-12",
+      "acts": [
+        1,
+        2
+      ],
+      "states": [
+        [
+          8,
+          0,
+          15,
+          11,
+          0
+        ],
+        [
+          15,
+          0,
+          22,
+          11,
+          0
+        ],
+        [
+          14,
+          0,
+          22,
+          11,
+          0
+        ]
+      ],
+      "kinds": [
+        "push",
+        "walk"
+      ]
+    },
+    "rgb_sha256": "368ae157086f9d28ec3fe63e430043ca3dca88b47a8d06071c085f2b62df0e25",
+    "ids_sha256": "05e8f9146a334b5b0205e05bd0dd4cbc0143de830273587b37353dd5ee538404"
+  },
+  "scene": {
+    "manifest": "quick",
+    "row": {
+      "venue": "H",
+      "l": {
+        "gate": 2,
+        "lever": 9,
+        "leverB": 16,
+        "pad": 3,
+        "padB": 5,
+        "walls": [
+          7,
+          30
+        ]
+      },
+      "s": [
+        8,
+        0,
+        15,
+        11,
+        0
+      ],
+      "gid": "train-W-08-09",
+      "uid": "T3-H-train-W-08-09-11-0",
+      "acts": [
+        1,
+        1
+      ],
+      "states": [
+        [
+          8,
+          0,
+          15,
+          11,
+          0
+        ],
+        [
+          15,
+          0,
+          22,
+          11,
+          0
+        ],
+        [
+          22,
+          0,
+          29,
+          11,
+          0
+        ]
+      ],
+      "kinds": [
+        "push",
+        "push"
+      ],
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "test": "T3",
+      "noise": "train-W-08-09-11"
+    },
+    "rgb_sha256": "1039192d4d858b6d9b3d0e218b5fcf7a4e5256f5442c6342a005c74b9bf0b2d2",
+    "ids_sha256": "8931d0f13b111df9b9f1b6c3acaa8828698072e64d595b47a8e2d2f696813a36"
+  },
+  "floor": {
+    "manifest": "mat",
+    "row": {
+      "venue": "W",
+      "l": {
+        "gate": 2,
+        "lever": 9,
+        "leverB": 16,
+        "pad": 3,
+        "padB": 5,
+        "walls": [
+          7,
+          30
+        ]
+      },
+      "s": [
+        8,
+        0,
+        15,
+        11,
+        0
+      ],
+      "gid": "train-W-08-09",
+      "uid": "material-train-W-08-09-11",
+      "acts": [
+        1,
+        1
+      ],
+      "states": [
+        [
+          8,
+          0,
+          15,
+          11,
+          0
+        ],
+        [
+          15,
+          0,
+          22,
+          11,
+          0
+        ],
+        [
+          22,
+          0,
+          29,
+          11,
+          0
+        ]
+      ],
+      "kinds": [
+        "push",
+        "push"
+      ],
+      "material_id": 7,
+      "split": "train"
+    },
+    "rgb_sha256": "9dc7ba735adccf45f3637f78386d6280083990320e73340b816e4e483a279ffe",
+    "ids_sha256": "8931d0f13b111df9b9f1b6c3acaa8828698072e64d595b47a8e2d2f696813a36"
+  }
+}

@@ -19,6 +19,11 @@ class RuleTest(unittest.TestCase):
                     self.assertEqual(list(map(json.loads, written.splitlines())), rows)
             finally:
                 os.chdir(cwd)
+        example = Path(__file__).with_name("example.json")
+        self.assertEqual(
+            json.loads(example.read_text(encoding="utf-8")),
+            {"inputs": inputs[14:16], "expected": answers[14:16]},
+        )
         self.assertEqual(len(inputs), 18)
         self.assertEqual(len(answers), 18)
         self.assertEqual(len({r["id"] for r in inputs}), 18)

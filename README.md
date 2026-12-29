@@ -72,3 +72,7 @@ E 表示两个动作对应的事件特征，EV 额外读视觉特征。原生版
 - [Lance/](Lance/) 收录训练使用的 Lance 模型相关源码子集，含本地注意力适配。上游版本见 [source_revision.json](Lance/source_revision.json)，授权见 [Lance/LICENSE](Lance/LICENSE)。[src/](src/) 提供 Torch 2.6 的 FlexAttention 兼容代码。
 
 本仓库只保存源代码、训练参数、固定样例 ID 和文档。模型文件、训练数据、渲染素材、缓存和生成视频单独存放。可复现的续训入口以现有的 10k 权重与六游戏标注包为起点。早期模型和理解实验另需历史特征缓存。
+
+## SwanLab 训练日志
+
+[26 个训练入口、云端设置与离线自测](experiments/training/)涵盖 Qwen Mask、仓库推箱和 Lance LoRA 等实验。
